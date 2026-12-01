@@ -1,0 +1,42 @@
+# 第三方参考仓库：只读克隆，各自带 .git，不入本仓库
+reference-repos/
+
+# ===== 本地文档、参赛材料与过程记录（不公开）=====
+# 赛题原文、附件、参考截图
+background/
+# 设计文档、答辩 PPT、证据日志与图片
+docs/
+# 本地工具脚本（接线图/框图/PPT/技术文档生成、串口录制），不随仓库发布
+tools/
+# 内部过程文档：根目录只保留 README
+/*.md
+!/README.md
+
+# 文档与演示文件（防止误提交）
+*.docx
+*.pptx
+*.pdf
+
+# 工具状态（DeepSeek Harness / 编辑器）
+.dsh/
+.vscode/
+*.code-workspace
+
+# 构建产物（固件二进制由 arduino-cli/IDE 从源码重建）
+build/
+*.bin
+*.elf
+*.map
+
+# 大体积媒体
+*.mp4
+*.mov
+
+# 系统垃圾
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Python 缓存
+__pycache__/
+*.pyc
